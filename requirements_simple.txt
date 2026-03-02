@@ -1,0 +1,8 @@
+streamlit
+google-generativeai
+langchain-community
+langchain-text-splitters
+unstructured
+faiss-cpu
+sentence-transformers
+tiktoken
